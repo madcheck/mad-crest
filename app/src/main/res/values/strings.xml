@@ -4,8 +4,10 @@
     <string name="tagline">The crest on the home screen.\nYour agent, one tap away.</string>
     <string name="crest_description">MAD verdict-stamp crest</string>
     <string name="open_terminal">CALL YOUR AGENT</string>
-    <string name="status_installed">AGENT: HOME.\nTap CALL YOUR AGENT — your seat answers.</string>
+    <string name="status_installed">AGENT: HOME.\nTap CALL YOUR AGENT — the phone opens. No terminal.</string>
+    <string name="status_calling">CALLING YOUR AGENT…\nYour phone opens in the browser.</string>
+    <string name="status_fallback">Silent start refused — opening the engine room this once.\nUpdate the seat to make it one tap.</string>
     <string name="status_missing">AGENT: NOT SET UP YET on this phone.\nTap CALL YOUR AGENT and the install page opens instead.\nNo dead ends.</string>
     <string name="status_no_browser">No browser answered. Set the agent up from madcheck.xyz, then tap again.</string>
-    <string name="footer">Zero permissions. No account, no tracking, no network calls of its own.\nSupport is free — madcheck@proton.me</string>
+    <string name="footer">One permission — the engine room\'s own gate. No account, no tracking, no network calls of its own.\nSupport is free — madcheck@proton.me</string>
 </resources>

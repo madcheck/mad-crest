@@ -9,14 +9,14 @@ No feed. No dashboard. No dead ends. A door, with a crest on it.
 ## What it does
 
 - Shows the MAD crest and one status line: whether **Termux** is installed on the phone.
-- One big action — **CALL YOUR AGENT** — fires an explicit Android intent to the seat's handset door (Termux, `com.termux` / `com.termux.app.TermuxActivity`, where MAD SEAT runs). The user never has to know which door did it.
+- One big action — **CALL YOUR AGENT** — fires Termux's RUN_COMMAND door: the seat starts silently in the background and the phone opens in the browser. **Nobody opens a terminal to get to the phone.** If the silent start is ever refused, the tap falls back to opening Termux directly — the old path — rather than dead-ending.
 - **If Termux is not installed**, the same tap opens the MAD install page — https://madcheck.xyz — in the browser. The screen says so before you tap. Nothing dead-ends.
 
 That is the whole app. Anything more would be decoration, and decoration doesn't grade.
 
 ## The receipts
 
-- **Zero permissions.** The manifest requests none. Check it: `app/src/main/AndroidManifest.xml`.
+- **One permission.** `com.termux.permission.RUN_COMMAND` — Termux's own gate for the silent start, and nothing else. Check it: `app/src/main/AndroidManifest.xml`.
 - **No account, no tracking, no analytics.** There is nothing to phone home to.
 - **No network calls of its own.** The install-page fallback is an `ACTION_VIEW` intent — your browser makes that call, not this app.
 - **Zero third-party dependencies.** Plain Android API, one activity, `minSdk 24`. The dependency block in `app/build.gradle` is empty on purpose.

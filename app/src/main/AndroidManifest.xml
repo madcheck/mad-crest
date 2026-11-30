@@ -2,10 +2,15 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!-- Package visibility (Android 11+): the only package this app ever
-         looks up is Termux. Nothing else. No permissions are requested. -->
+         looks up is Termux. Nothing else. -->
     <queries>
         <package android:name="com.termux" />
     </queries>
+
+    <!-- The one permission: Termux's own gate for its RUN_COMMAND door,
+         which is how the tap starts the seat silently in the background.
+         No other permission is requested. -->
+    <uses-permission android:name="com.termux.permission.RUN_COMMAND" />
 
     <application
         android:allowBackup="false"

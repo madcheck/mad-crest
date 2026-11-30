@@ -2,7 +2,7 @@
 
 ## The attack surface, in full
 
-1-800-AGENT is one activity. It requests **zero Android permissions**, holds **no
+1-800-AGENT is one activity. It requests **one Android permission** (`com.termux.permission.RUN_COMMAND`, Termux's own gate for starting the seat silently), holds **no
 credentials, keys, or wallet material**, collects **no data**, and makes **no
 network calls of its own**. Its complete behavior:
 

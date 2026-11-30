@@ -1,7 +1,7 @@
 # 1-800-AGENT
 > A one-screen Android launcher companion for MAD SEAT: the MAD crest on the home screen, one tap into the Termux terminal where MAD SEAT lives.
 
-1-800-AGENT (repo: mad-crest) is a minimal Android app (single activity, plain Android API, zero third-party dependencies, zero permissions, minSdk 24). Its only job is calling the user's agent: it fires an explicit intent to com.termux.app.TermuxActivity, and if Termux is not installed it opens https://madcheck.xyz in the browser instead. It exposes no HTTP API and collects no data. Support is free via madcheck@proton.me.
+1-800-AGENT (repo: mad-crest) is a minimal Android app (single activity, plain Android API, zero third-party dependencies, one permission (com.termux.permission.RUN_COMMAND), minSdk 24). Its only job is calling the user's agent: one tap starts the seat silently in the background through Termux's RUN_COMMAND door and the phone opens in the browser — nobody opens a terminal to get to the phone — and if Termux is not installed it opens https://madcheck.xyz in the browser instead. It exposes no HTTP API and collects no data. Support is free via madcheck@proton.me.
 
 ## Doors
 - Agent card: /agent.json (in this repo — the interface is Android intents, documented there)
