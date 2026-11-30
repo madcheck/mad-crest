@@ -1,15 +1,15 @@
-# MAD Crest
+# 1-800-AGENT
 
 **The crest on the home screen. The auditor in the terminal.**
 
-MAD Crest is a one-screen Android companion for **MAD SEAT / MAD PHONE**. It does exactly one job: it sits on the Android home screen wearing the MAD verdict-stamp crest, shows the seat status, and — one tap — opens the terminal where MAD SEAT lives.
+**1-800-AGENT** is the link on the home screen — a one-screen Android companion for **MAD SEAT / MAD PHONE**. It does exactly one job: it sits on the Android home screen wearing the MAD verdict-stamp crest, shows the seat status, and — one tap — calls your agent. No terminal on the label: the engine room stays under the hood, the name on the door is the number.
 
 No feed. No dashboard. No dead ends. A door, with a crest on it.
 
 ## What it does
 
 - Shows the MAD crest and one status line: whether **Termux** is installed on the phone.
-- One big action — **OPEN TERMINAL** — fires an explicit Android intent to Termux (`com.termux` / `com.termux.app.TermuxActivity`). MAD SEAT runs inside Termux; the crest takes you straight to it, still on the Android screen.
+- One big action — **CALL YOUR AGENT** — fires an explicit Android intent to the seat's handset door (Termux, `com.termux` / `com.termux.app.TermuxActivity`, where MAD SEAT runs). The user never has to know which door did it.
 - **If Termux is not installed**, the same tap opens the MAD install page — https://madcheck.xyz — in the browser. The screen says so before you tap. Nothing dead-ends.
 
 That is the whole app. Anything more would be decoration, and decoration doesn't grade.

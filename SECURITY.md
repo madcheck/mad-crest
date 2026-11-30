@@ -1,8 +1,8 @@
-# Security — MAD Crest
+# Security — 1-800-AGENT
 
 ## The attack surface, in full
 
-MAD Crest is one activity. It requests **zero Android permissions**, holds **no
+1-800-AGENT is one activity. It requests **zero Android permissions**, holds **no
 credentials, keys, or wallet material**, collects **no data**, and makes **no
 network calls of its own**. Its complete behavior:
 
@@ -13,8 +13,8 @@ network calls of its own**. Its complete behavior:
 3. If Termux is absent, it hands `https://madcheck.xyz` to the user's browser
    via `ACTION_VIEW`.
 
-If you find behavior beyond this list in a build claiming to be MAD Crest, the
-build is not MAD Crest — report it.
+If you find behavior beyond this list in a build claiming to be 1-800-AGENT, the
+build is not 1-800-AGENT — report it.
 
 ## Reporting a vulnerability
 
