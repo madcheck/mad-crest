@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive-icon foreground: the same crest, scaled into the safe zone
+     so launcher masks (circle, squircle) never clip the ring. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#D92323"
+        android:fillType="evenOdd"
+        android:pathData="M54,22a32,32 0 1,0 0,64a32,32 0 1,0 0,-64M54,26.5a27.5,27.5 0 1,0 0,55a27.5,27.5 0 1,0 0,-55" />
+
+    <path
+        android:fillColor="#D92323"
+        android:pathData="M38.2,65.9 L38.2,42.1 L47.4,42.1 L54,52 L60.6,42.1 L69.8,42.1 L69.8,65.9 L61.9,65.9 L61.9,52 L54,61.3 L46.1,52 L46.1,65.9 Z" />
+
+    <path
+        android:fillColor="#D92323"
+        android:pathData="M38.2,69.8 h31.6 v3.3 h-31.6 Z" />
+</vector>

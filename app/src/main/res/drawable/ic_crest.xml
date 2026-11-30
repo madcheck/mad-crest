@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MAD verdict-stamp crest: double-struck ring, block M, stamp bar.
+     Drawn, not photographed. Red on transparent; sits on the dark screen. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#D92323"
+        android:fillType="evenOdd"
+        android:pathData="M54,6a48,48 0 1,0 0,96a48,48 0 1,0 0,-96M54,13a41,41 0 1,0 0,82a41,41 0 1,0 0,-82" />
+
+    <path
+        android:fillColor="#D92323"
+        android:pathData="M30,72 L30,36 L44,36 L54,51 L64,36 L78,36 L78,72 L66,72 L66,51 L54,65 L42,51 L42,72 Z" />
+
+    <path
+        android:fillColor="#D92323"
+        android:pathData="M30,78 h48 v5 h-48 Z" />
+</vector>

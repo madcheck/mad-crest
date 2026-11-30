@@ -1,0 +1,6 @@
+# Booking — MAD Crest build
+
+- **Work:** Design + build of MAD Crest v0.1.0 — one-screen Android companion app (crest, seat status, Termux intent door, install-page fallback), full agent-door set, CI build to a green debug APK.
+- **Booked as:** Desk work on the MAD×FLOW book, payable in **USDG or RCPT** at the payer's choice. Book entry only — no invoice issued, no payment link, nothing moves until the desk settles it.
+- **Proposed price:** **$150** (USDG, or the RCPT equivalent at the day's published F) — **PROPOSED, not confirmed.** A one-screen app is a smaller job than a MAD FIX ($250); the number is priced to the work, not the catalog. Founder confirms or corrects.
+- **Support:** **FREE.** Not included in the price because it is never charged: fixes, rebuilds, and answers about this app cost nothing, forever. See README.

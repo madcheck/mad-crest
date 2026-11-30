@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MAD Crest</string>
+    <string name="tagline">The crest on the home screen.\nThe auditor in the terminal.</string>
+    <string name="crest_description">MAD verdict-stamp crest</string>
+    <string name="open_terminal">OPEN TERMINAL</string>
+    <string name="status_installed">TERMUX: INSTALLED — the seat door is open.\nMAD SEAT is waiting in the terminal.</string>
+    <string name="status_missing">TERMUX: NOT FOUND on this phone.\nTap OPEN TERMINAL and the install page opens instead.\nNo dead ends.</string>
+    <string name="status_no_browser">No browser answered. Install Termux from your app store, then tap again.</string>
+    <string name="footer">Zero permissions. No account, no tracking, no network calls of its own.\nSupport is free — madcheck@proton.me</string>
+</resources>
